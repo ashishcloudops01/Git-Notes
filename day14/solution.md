@@ -74,8 +74,3 @@ Show us your knowledge mixed with your creativity 😎.
 - `git merge dev` - merge it into `master/main`.
 - `git log` -  show all commits in the current branch’s history.
 
-### Reference
-
-For your reference, check out this [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf). However, ensure that your cheat sheet is unique.
-
-[LinkedIn](https://www.linkedin.com/in/bhavin-savaliya/)
