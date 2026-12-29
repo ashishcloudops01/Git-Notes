@@ -85,15 +85,3 @@ For a better understanding of Git Rebase and Merge, check out this [article](htt
      ```bash
      git rebase master
      ```
-
-## Note:
-
-Following best practices for branching is important. Check out these [best practices](https://www.flagship.io/git-branching-strategies/) that the industry follows.
-
-Simple Reference on branching: [video](https://youtu.be/NzjK9beT_CY)
-
-Advanced Reference on branching: [video](https://youtu.be/7xhkEQS3dXw)
-
-Share your learnings from this task on LinkedIn using #90DaysOfDevOps Challenge. Happy Learning!
-
-[← Previous Day](../day12/README.md) | [Next Day →](../day14/README.md)
