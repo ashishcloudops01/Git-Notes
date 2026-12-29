@@ -90,5 +90,3 @@
 
 ![image](https://github.com/Bhavin213/90DaysOfDevOps/blob/master/2024/day12/image/gitui2.png)
 
-
-[LinkedIn](https://www.linkedin.com/in/bhavin-savaliya/)
